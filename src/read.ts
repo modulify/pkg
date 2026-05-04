@@ -41,9 +41,7 @@ export function readNested (
   sync(pattern).sort().forEach(path => {
     try {
       const node = readWorkspace(path, parent, level)
-      if (parent) {
-        parent.children.push(node)
-      }
+      parent.children.push(node)
 
       node.manifest.workspaces?.forEach(w => readNested(node, w, level + 1))
     } catch (e) {

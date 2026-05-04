@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 
 import { join } from 'node:path'
-import { read } from '@/read'
+import { read, readWorkspace } from '@/read'
 
 describe('read.ts', () => {
   it('reads worktree where workspaces defined by exact names', () => {
@@ -99,6 +99,19 @@ describe('read.ts', () => {
       parent: null,
       children: [],
     }))
+  })
+
+  it('uses fallback name and default level when reading manifest without name', () => {
+    const path = join(__dirname, 'fixtures', 'worktree-no-name')
+
+    expect(readWorkspace(path, null)).toEqual({
+      name: '%NONE%',
+      path,
+      manifest: {},
+      level: 1,
+      parent: null,
+      children: [],
+    })
   })
 
   it('fails on worktree where workspaces contain broken manifests', () => {
