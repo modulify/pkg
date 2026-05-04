@@ -18,6 +18,14 @@ export default mergeConfig(basic, defineConfig({
   test: {
     coverage: {
       provider: 'istanbul',
+      all: true,
+      reporter: [
+        ['text', { skipFull: false }],
+        'html',
+        'clover',
+        'json',
+      ],
+      skipFull: false,
       include: ['src/**'],
     },
   },

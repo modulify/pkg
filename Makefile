@@ -6,29 +6,31 @@ YARN=yarn
 	$(TARGET_HEADER)
 	cp .yarnrc.dist.yml .yarnrc.yml
 
-.PHONY: pnp
-pnp: package.json yarn.lock ## Installs dependencies
+.PHONY: install
+install: .yarnrc.yml package.json yarn.lock ## Installs dependencies
 	$(TARGET_HEADER)
 	$(YARN) install --silent
-	@touch .pnp.loader.mjs || true
+
+.PHONY: pnp
+pnp: install
 
 .PHONY: build
-build: pnp ## Creates a dist catalogue with library build
+build: install ## Creates a dist catalogue with library build
 	$(TARGET_HEADER)
 	$(YARN) build
 
 .PHONY: eslint
-eslint: pnp ## Runs eslint
+eslint: install ## Runs eslint
 	$(TARGET_HEADER)
-	$(YARN) lint
+	$(YARN) eslint
 
 .PHONY: test
-test: pnp ## Runs autotests
+test: install ## Runs autotests
 	$(TARGET_HEADER)
 	$(YARN) test
 
 .PHONY: test-coverage
-test-coverage: pnp ## Runs autotests with --coverage
+test-coverage: install ## Runs autotests with --coverage
 	$(TARGET_HEADER)
 	$(YARN) test:coverage
 

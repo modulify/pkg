@@ -3,7 +3,7 @@ import {
   mergeConfig,
 } from 'vite'
 
-import dts from 'vite-plugin-dts'
+import dts from 'unplugin-dts/vite'
 
 import { join, resolve } from 'node:path'
 
@@ -39,7 +39,7 @@ export default mergeConfig(basic, defineConfig({
       output: {
         exports: 'named',
         dir: join(__dirname, '/dist'),
-        chunkFileNames: '[name].[format].js',
+        chunkFileNames: '[name]-[hash].[format]',
       },
     },
   },
