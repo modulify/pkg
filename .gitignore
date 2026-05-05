@@ -19,3 +19,5 @@ tests/temporary
 .pnp.cjs
 .pnp.loader.mjs
 .yarnrc.yml
+
+auth.json
