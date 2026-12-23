@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/modulify/pkg/compare/v2.0.1...v2.0.2) (2026-12-23)
+
+### Bug Fixes
+
+* remediate vulnerable dependencies ([20792b7](https://github.com/modulify/pkg/commit/20792b7e3c6052f757590c5d9fab0eaa992c0cd8))
+* export public declaration subpaths ([f8725ea](https://github.com/modulify/pkg/commit/f8725ea24000632cb05fcb07fb974232cc33f6c0))
+
 ## [2.0.1](https://github.com/modulify/pkg/compare/v2.0.0...v2.0.1) (2026-12-23)
 
 ### Bug Fixes

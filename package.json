@@ -2,7 +2,7 @@
   "name": "@modulify/pkg",
   "type": "module",
   "license": "ISC",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Utils for working with nodejs packages worktree",
   "author": "zaytsev.modulify@gmail.com",
   "contributors": [
