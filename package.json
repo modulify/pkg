@@ -18,6 +18,9 @@
         "default": "./dist/index.mjs"
       }
     },
+    "./types/*": {
+      "types": "./types/*.d.ts"
+    },
     "./*": {
       "import": {
         "types": "./dist/*.d.ts",
