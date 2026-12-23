@@ -43,7 +43,8 @@
     "dist",
     "types",
     "README.md",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "logo.png"
   ],
   "dependencies": {
     "detect-indent": "^8.0.0",

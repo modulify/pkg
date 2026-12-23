@@ -1,7 +1,6 @@
 # Releasing @modulify/pkg
 
-Use Node.js 22.13 or newer and the Yarn version pinned in `package.json`.
-Run `make .yarnrc.yml` and `yarn install --immutable` before using the release scripts.
+Follow the [development setup](../DEVELOPMENT.md#setup) before using the release scripts.
 
 Preview version and changelog changes with `yarn release:dry`. Pass
 `--release-as major` to preview a major release, or `--prerelease rc` to preview
