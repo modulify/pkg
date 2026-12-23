@@ -3,6 +3,7 @@
 Worktrees traverse, read & update util
 
 [![npm version](https://img.shields.io/npm/v/@modulify/pkg.svg)](https://www.npmjs.com/package/@modulify/pkg)
+[![Module type: ESM-only](https://img.shields.io/badge/module%20type-ESM--only-brightgreen)](https://nodejs.org/api/esm.html)
 [![Tests Status](https://github.com/modulify/pkg/actions/workflows/tests.yml/badge.svg)](https://github.com/modulify/pkg/actions)
 [![codecov](https://codecov.io/gh/modulify/pkg/branch/main/graph/badge.svg)](https://codecov.io/gh/modulify/pkg)
 
@@ -39,7 +40,11 @@ npm install @modulify/pkg
 
 ## Requirements
 
-- **Node.js**: `>=20.0.0`
+- **Node.js**: `>=22.13.0`
+
+Load the package with an ES module `import` or a dynamic `import()`.
+
+The [release guide](docs/RELEASING.md) covers publishing to npm.
 
 ---
 

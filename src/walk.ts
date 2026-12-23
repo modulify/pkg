@@ -1,4 +1,4 @@
-import type { Workspace } from '~types/worktree'
+import type { Workspace } from '~types/worktree.js'
 
 /**
  * Visits nodes in worktree and performs actions on each node

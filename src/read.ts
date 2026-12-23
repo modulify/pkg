@@ -1,5 +1,5 @@
-import type { Manifest } from '~types/manifest'
-import type { Workspace } from '~types/worktree'
+import type { Manifest } from '~types/manifest.js'
+import type { Workspace } from '~types/worktree.js'
 
 import { join } from 'node:path'
 import { readFileSync } from 'node:fs'

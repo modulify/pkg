@@ -180,7 +180,7 @@ export interface ConditionalExports {
   /**
    * Any custom conditions are also allowed, such as custom environments.
    */
-  [custom: string]: ExportsEntry
+  [custom: string]: ExportsEntry | undefined
 }
 
 /** Specifies supported Node.js or package engine versions. */

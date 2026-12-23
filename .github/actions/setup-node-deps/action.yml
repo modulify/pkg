@@ -1,0 +1,27 @@
+name: Setup Node and dependencies
+description: Install project dependencies with the pinned Yarn version.
+
+inputs:
+  node-version:
+    description: Node.js version
+    default: 24.x
+  registry-url:
+    description: Optional npm registry for publication
+    default: ''
+
+runs:
+  using: composite
+  steps:
+    - name: Setup Node.js
+      uses: actions/setup-node@v6
+      with:
+        node-version: ${{ inputs.node-version }}
+        registry-url: ${{ inputs.registry-url }}
+        package-manager-cache: false
+
+    - name: Install dependencies
+      shell: bash
+      run: |
+        corepack enable
+        make .yarnrc.yml
+        yarn install --immutable

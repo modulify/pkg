@@ -18,28 +18,26 @@ export default mergeConfig(basic, defineConfig({
   build: {
     lib: {
       name,
-      formats: ['es', 'cjs'],
+      formats: ['es'],
       entry: {
         'index': resolve(__dirname, './src/index.ts'),
         'read': resolve(__dirname, './src/read.ts'),
         'update': resolve(__dirname, './src/update.ts'),
         'walk': resolve(__dirname, './src/walk.ts'),
       },
-      fileName: (format, name) => `${name}.${{
-        es: 'mjs',
-        cjs: 'cjs',
-      }[format as 'es' | 'cjs']}`,
+      fileName: (_format, name) => `${name}.mjs`,
     },
     minify: false,
     rollupOptions: {
+      platform: 'node',
       external: [
         /node:[a-zA-Z]*/,
         ...Object.keys(dependencies),
       ],
       output: {
-        exports: 'named',
         dir: join(__dirname, '/dist'),
-        chunkFileNames: '[name]-[hash].[format]',
+        preserveModules: true,
+        preserveModulesRoot: resolve(__dirname, 'src'),
       },
     },
   },
