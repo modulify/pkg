@@ -9,6 +9,10 @@ make .yarnrc.yml
 yarn install --immutable
 ```
 
+The `fsevents` resolution uses the official npm archive. It includes the macOS
+binary and has no install script. The npm registry metadata for 2.3.3 lists a
+`node-gyp rebuild` script, so Yarn adds `node-gyp` when resolving by version.
+
 ## Checks
 
 ```sh
