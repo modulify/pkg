@@ -58,10 +58,13 @@ import { read, update, walk } from '@modulify/pkg'
 import { readManifest } from '@modulify/pkg/read'
 import { stringify } from '@modulify/pkg/update'
 import { walk as walkSubpath } from '@modulify/pkg/walk'
+import type { Manifest } from '@modulify/pkg/types/manifest'
+import type { Workspace } from '@modulify/pkg/types/worktree'
 
-update('workspace', readManifest('workspace'))
+const manifest: Manifest = readManifest('workspace')
+update('workspace', manifest)
 stringify({ name: 'example' }, 2, '\\n')
-const tree = read('workspace')
+const tree: Workspace = read('workspace')
 await walk([tree], async node => { node.name.toUpperCase() })
 await walkSubpath([tree], async node => { node.name.toUpperCase() })
 `)
