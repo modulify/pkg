@@ -22,7 +22,10 @@ try {
     'install', '--omit=dev', '--ignore-scripts', '--no-audit', '--no-fund',
     '--package-lock=false', '--cache', npmCache, join(consumerRoot, archives[0]),
   ])
-  const installedDist = join(consumerRoot, 'node_modules/@modulify/pkg/dist')
+  const installedPackage = join(consumerRoot, 'node_modules/@modulify/pkg')
+  assert.ok((await readdir(installedPackage)).includes('logo.png'), 'The package must include the README logo')
+
+  const installedDist = join(installedPackage, 'dist')
   for (const path of await readdir(installedDist, { recursive: true })) {
     assert.doesNotMatch(path, /\.cjs$|^(?:node_modules|vendor)(?:[/\\]|$)/)
   }

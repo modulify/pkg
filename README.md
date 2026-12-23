@@ -44,8 +44,6 @@ npm install @modulify/pkg
 
 Load the package with an ES module `import` or a dynamic `import()`.
 
-The [release guide](docs/RELEASING.md) covers publishing to npm.
-
 ---
 
 ## Usage
