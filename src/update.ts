@@ -1,4 +1,4 @@
-import type { Manifest } from '~types/manifest'
+import type { Manifest } from '~types/manifest.js'
 
 import detectIndent from 'detect-indent'
 import { detectNewline } from 'detect-newline'

@@ -1,3 +1,3 @@
-export { read } from './read'
-export { update } from './update'
-export { walk } from './walk'
+export { read } from './read.js'
+export { update } from './update.js'
+export { walk } from './walk.js'

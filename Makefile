@@ -34,6 +34,12 @@ test-coverage: install ## Runs autotests with --coverage
 	$(TARGET_HEADER)
 	$(YARN) test:coverage
 
+.PHONY: release
+release: .yarnrc.yml ## Bumps version and creates a local release commit and tag
+	$(TARGET_HEADER)
+	$(YARN) install --immutable
+	$(YARN) release $(if $(as),--release-as $(as))
+
 .PHONY: help
 help: ## Calls recipes list
 	@cat $(MAKEFILE_LIST) | grep -e "^[a-zA-Z_\-]*: *.*## *" | awk '\
