@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1](https://github.com/modulify/pkg/compare/v2.0.0...v2.0.1) (2026-12-23)
+
+### Bug Fixes
+
+* include the README logo in the npm package ([82d629d](https://github.com/modulify/pkg/commit/82d629d78aaf8004e69f9d9398ae3944c662b449))
+
 ## [2.0.0](https://github.com/modulify/pkg/compare/v1.0.1...v2.0.0) (2026-12-23)
 
 ### ⚠ BREAKING CHANGE
