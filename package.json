@@ -70,6 +70,9 @@
     "vite": "^8.4.5",
     "vitest": "^4.1.12"
   },
+  "resolutions": {
+    "fsevents@npm:~2.3.3": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz"
+  },
   "packageManager": "yarn@4.6.0",
   "publishConfig": {
     "access": "public"
